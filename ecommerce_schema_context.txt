@@ -1,0 +1,45 @@
+
+Database: E-commerce Analytics
+
+Table: customers
+Columns:
+customer_id, customer_unique_id, customer_zip_code_prefix,
+customer_city, customer_state
+
+Table: orders
+Columns:
+order_id, customer_id, order_status,
+order_purchase_timestamp, order_approved_at,
+order_delivered_carrier_date,
+order_delivered_customer_date,
+order_estimated_delivery_date
+
+Table: order_items
+Columns:
+order_id, order_item_id,
+product_id, seller_id,
+shipping_limit_date, price, freight_value
+
+Table: payments
+Columns:
+order_id, payment_sequential,
+payment_type, payment_installments,
+payment_value
+
+Table: products
+Columns:
+product_id, product_category,
+product_name_length,
+product_description_length,
+product_photos_qty,
+product_weight_g,
+product_length_cm,
+product_height_cm,
+product_width_cm
+
+Table: sellers
+Columns:
+seller_id,
+seller_zip_code_prefix,
+seller_city,
+seller_state

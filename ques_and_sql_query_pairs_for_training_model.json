@@ -1,0 +1,1097 @@
+[
+    {
+        "question": "Show distinct customer cities.",
+        "sql": "SELECT DISTINCT customer_city FROM customers;",
+        "level": "easy"
+    },
+    {
+        "question": "What are the different cities of customers?",
+        "sql": "SELECT DISTINCT customer_city FROM customers;",
+        "level": "easy"
+    },
+    {
+        "question": "Display all unique customer cities.",
+        "sql": "SELECT DISTINCT customer_city FROM customers;",
+        "level": "easy"
+    },
+    {
+        "question": "Give the list of cities where customers live.",
+        "sql": "SELECT DISTINCT customer_city FROM customers;",
+        "level": "easy"
+    },
+    {
+        "question": "Retrieve unique values of customer_city from customers table.",
+        "sql": "SELECT DISTINCT customer_city FROM customers;",
+        "level": "easy"
+    },
+    {
+        "question": "Count the number of orders placed in 2017.",
+        "sql": "SELECT COUNT(order_id) FROM orders WHERE YEAR(order_purchase_timestamp) = 2017;",
+        "level": "medium"
+    },
+    {
+        "question": "How many orders were placed in the year 2017?",
+        "sql": "SELECT COUNT(order_id) FROM orders WHERE YEAR(order_purchase_timestamp) = 2017;",
+        "level": "medium"
+    },
+    {
+        "question": "Give the total order count for 2017.",
+        "sql": "SELECT COUNT(order_id) FROM orders WHERE YEAR(order_purchase_timestamp) = 2017;",
+        "level": "medium"
+    },
+    {
+        "question": "Show the number of orders in 2017.",
+        "sql": "SELECT COUNT(order_id) FROM orders WHERE YEAR(order_purchase_timestamp) = 2017;",
+        "level": "medium"
+    },
+    {
+        "question": "Total orders recorded during 2017?",
+        "sql": "SELECT COUNT(order_id) FROM orders WHERE YEAR(order_purchase_timestamp) = 2017;",
+        "level": "medium"
+    },
+    {
+        "question": "Count all orders where purchase year is 2017.",
+        "sql": "SELECT COUNT(order_id) FROM orders WHERE YEAR(order_purchase_timestamp) = 2017;",
+        "level": "medium"
+    },
+    {
+        "question": "Count the number of orders placed in 2016.",
+        "sql": "SELECT COUNT(order_id) FROM orders WHERE YEAR(order_purchase_timestamp) = 2016;",
+        "level": "medium"
+    },
+    {
+        "question": "How many orders were placed in the year 2016?",
+        "sql": "SELECT COUNT(order_id) FROM orders WHERE YEAR(order_purchase_timestamp) = 2016;",
+        "level": "medium"
+    },
+    {
+        "question": "Give the total order count for 2016.",
+        "sql": "SELECT COUNT(order_id) FROM orders WHERE YEAR(order_purchase_timestamp) = 2016;",
+        "level": "medium"
+    },
+    {
+        "question": "Show the number of orders in 2016.",
+        "sql": "SELECT COUNT(order_id) FROM orders WHERE YEAR(order_purchase_timestamp) = 2016;",
+        "level": "medium"
+    },
+    {
+        "question": "Total orders recorded during 2016?",
+        "sql": "SELECT COUNT(order_id) FROM orders WHERE YEAR(order_purchase_timestamp) = 2016;",
+        "level": "medium"
+    },
+    {
+        "question": "Count all orders where purchase year is 2016.",
+        "sql": "SELECT COUNT(order_id) FROM orders WHERE YEAR(order_purchase_timestamp) = 2016;",
+        "level": "medium"
+    },
+    {
+        "question": "Count the number of orders placed in 2018.",
+        "sql": "SELECT COUNT(order_id) FROM orders WHERE YEAR(order_purchase_timestamp) = 2018;",
+        "level": "medium"
+    },
+    {
+        "question": "How many orders were placed in the year 2018?",
+        "sql": "SELECT COUNT(order_id) FROM orders WHERE YEAR(order_purchase_timestamp) = 2018;",
+        "level": "medium"
+    },
+    {
+        "question": "Give the total order count for 2018.",
+        "sql": "SELECT COUNT(order_id) FROM orders WHERE YEAR(order_purchase_timestamp) = 2018;",
+        "level": "medium"
+    },
+    {
+        "question": "Show the number of orders in 2018.",
+        "sql": "SELECT COUNT(order_id) FROM orders WHERE YEAR(order_purchase_timestamp) = 2018;",
+        "level": "medium"
+    },
+    {
+        "question": "Total orders recorded during 2018?",
+        "sql": "SELECT COUNT(order_id) FROM orders WHERE YEAR(order_purchase_timestamp) = 2018;",
+        "level": "medium"
+    },
+    {
+        "question": "Count all orders where purchase year is 2018.",
+        "sql": "SELECT COUNT(order_id) FROM orders WHERE YEAR(order_purchase_timestamp) = 2018;",
+        "level": "medium"
+    },
+    {
+        "question": "What is the total sales amount for each product category?",
+        "sql": "SELECT products.product_category, ROUND(SUM(payments.payment_value), 2) FROM products JOIN order_items ON order_items.product_id = products.product_id JOIN payments ON payments.order_id = order_items.order_id GROUP BY products.product_category;",
+        "level": "hard"
+    },
+    {
+        "question": "Show total revenue grouped by product category.",
+        "sql": "SELECT products.product_category, ROUND(SUM(payments.payment_value), 2) FROM products JOIN order_items ON order_items.product_id = products.product_id JOIN payments ON payments.order_id = order_items.order_id GROUP BY products.product_category;",
+        "level": "hard"
+    },
+    {
+        "question": "Calculate total payment value for each product category.",
+        "sql": "SELECT products.product_category, ROUND(SUM(payments.payment_value), 2) FROM products JOIN order_items ON order_items.product_id = products.product_id JOIN payments ON payments.order_id = order_items.order_id GROUP BY products.product_category;",
+        "level": "hard"
+    },
+    {
+        "question": "Display category-wise total sales.",
+        "sql": "SELECT products.product_category, ROUND(SUM(payments.payment_value), 2) FROM products JOIN order_items ON order_items.product_id = products.product_id JOIN payments ON payments.order_id = order_items.order_id GROUP BY products.product_category;",
+        "level": "hard"
+    },
+    {
+        "question": "Find the total sales for every product category.",
+        "sql": "SELECT products.product_category, ROUND(SUM(payments.payment_value), 2) FROM products JOIN order_items ON order_items.product_id = products.product_id JOIN payments ON payments.order_id = order_items.order_id GROUP BY products.product_category;",
+        "level": "hard"
+    },
+    {
+        "question": "Give the revenue generated per product category.",
+        "sql": "SELECT products.product_category, ROUND(SUM(payments.payment_value), 2) FROM products JOIN order_items ON order_items.product_id = products.product_id JOIN payments ON payments.order_id = order_items.order_id GROUP BY products.product_category;",
+        "level": "hard"
+    },
+    {
+        "question": "Show total sales for each product category in 2017.",
+        "sql": "SELECT products.product_category, ROUND(SUM(payments.payment_value), 2) FROM products JOIN order_items ON order_items.product_id = products.product_id JOIN payments ON payments.order_id = order_items.order_id JOIN orders ON orders.order_id = payments.order_id WHERE YEAR(orders.order_purchase_timestamp) = 2017 GROUP BY products.product_category;",
+        "level": "hard"
+    },
+    {
+        "question": "Display total revenue per product category for the year 2017.",
+        "sql": "SELECT products.product_category, ROUND(SUM(payments.payment_value), 2) FROM products JOIN order_items ON order_items.product_id = products.product_id JOIN payments ON payments.order_id = order_items.order_id JOIN orders ON orders.order_id = payments.order_id WHERE YEAR(orders.order_purchase_timestamp) = 2017 GROUP BY products.product_category;",
+        "level": "hard"
+    },
+    {
+        "question": "What is the total payment amount grouped by product category in 2017?",
+        "sql": "SELECT products.product_category, ROUND(SUM(payments.payment_value), 2) FROM products JOIN order_items ON order_items.product_id = products.product_id JOIN payments ON payments.order_id = order_items.order_id JOIN orders ON orders.order_id = payments.order_id WHERE YEAR(orders.order_purchase_timestamp) = 2017 GROUP BY products.product_category;",
+        "level": "hard"
+    },
+    {
+        "question": "Calculate category-wise sales for 2017.",
+        "sql": "SELECT products.product_category, ROUND(SUM(payments.payment_value), 2) FROM products JOIN order_items ON order_items.product_id = products.product_id JOIN payments ON payments.order_id = order_items.order_id JOIN orders ON orders.order_id = payments.order_id WHERE YEAR(orders.order_purchase_timestamp) = 2017 GROUP BY products.product_category;",
+        "level": "hard"
+    },
+    {
+        "question": "Give total sales by product category for orders placed in 2017.",
+        "sql": "SELECT products.product_category, ROUND(SUM(payments.payment_value), 2) FROM products JOIN order_items ON order_items.product_id = products.product_id JOIN payments ON payments.order_id = order_items.order_id JOIN orders ON orders.order_id = payments.order_id WHERE YEAR(orders.order_purchase_timestamp) = 2017 GROUP BY products.product_category;",
+        "level": "hard"
+    },
+    {
+        "question": "Find total revenue for each product category during 2017.",
+        "sql": "SELECT products.product_category, ROUND(SUM(payments.payment_value), 2) FROM products JOIN order_items ON order_items.product_id = products.product_id JOIN payments ON payments.order_id = order_items.order_id JOIN orders ON orders.order_id = payments.order_id WHERE YEAR(orders.order_purchase_timestamp) = 2017 GROUP BY products.product_category;",
+        "level": "hard"
+    },
+    {
+        "question": "Show total sales for each product category in 2016.",
+        "sql": "SELECT products.product_category, ROUND(SUM(payments.payment_value), 2) FROM products JOIN order_items ON order_items.product_id = products.product_id JOIN payments ON payments.order_id = order_items.order_id JOIN orders ON orders.order_id = payments.order_id WHERE YEAR(orders.order_purchase_timestamp) = 2016 GROUP BY products.product_category;",
+        "level": "hard"
+    },
+    {
+        "question": "Display total revenue per product category for the year 2016.",
+        "sql": "SELECT products.product_category, ROUND(SUM(payments.payment_value), 2) FROM products JOIN order_items ON order_items.product_id = products.product_id JOIN payments ON payments.order_id = order_items.order_id JOIN orders ON orders.order_id = payments.order_id WHERE YEAR(orders.order_purchase_timestamp) = 2016 GROUP BY products.product_category;",
+        "level": "hard"
+    },
+    {
+        "question": "What is the total payment amount grouped by product category in 2016?",
+        "sql": "SELECT products.product_category, ROUND(SUM(payments.payment_value), 2) FROM products JOIN order_items ON order_items.product_id = products.product_id JOIN payments ON payments.order_id = order_items.order_id JOIN orders ON orders.order_id = payments.order_id WHERE YEAR(orders.order_purchase_timestamp) = 2016 GROUP BY products.product_category;",
+        "level": "hard"
+    },
+    {
+        "question": "Calculate category-wise sales for 2016.",
+        "sql": "SELECT products.product_category, ROUND(SUM(payments.payment_value), 2) FROM products JOIN order_items ON order_items.product_id = products.product_id JOIN payments ON payments.order_id = order_items.order_id JOIN orders ON orders.order_id = payments.order_id WHERE YEAR(orders.order_purchase_timestamp) = 2016 GROUP BY products.product_category;",
+        "level": "hard"
+    },
+    {
+        "question": "Give total sales by product category for orders placed in 2016.",
+        "sql": "SELECT products.product_category, ROUND(SUM(payments.payment_value), 2) FROM products JOIN order_items ON order_items.product_id = products.product_id JOIN payments ON payments.order_id = order_items.order_id JOIN orders ON orders.order_id = payments.order_id WHERE YEAR(orders.order_purchase_timestamp) = 2016 GROUP BY products.product_category;",
+        "level": "hard"
+    },
+    {
+        "question": "Find total revenue for each product category during 2016.",
+        "sql": "SELECT products.product_category, ROUND(SUM(payments.payment_value), 2) FROM products JOIN order_items ON order_items.product_id = products.product_id JOIN payments ON payments.order_id = order_items.order_id JOIN orders ON orders.order_id = payments.order_id WHERE YEAR(orders.order_purchase_timestamp) = 2016 GROUP BY products.product_category;",
+        "level": "hard"
+    },
+    {
+        "question": "Show total sales for each product category in 2018.",
+        "sql": "SELECT products.product_category, ROUND(SUM(payments.payment_value), 2) FROM products JOIN order_items ON order_items.product_id = products.product_id JOIN payments ON payments.order_id = order_items.order_id JOIN orders ON orders.order_id = payments.order_id WHERE YEAR(orders.order_purchase_timestamp) = 2016 GROUP BY products.product_category;",
+        "level": "hard"
+    },
+    {
+        "question": "Display total revenue per product category for the year 2018.",
+        "sql": "SELECT products.product_category, ROUND(SUM(payments.payment_value), 2) FROM products JOIN order_items ON order_items.product_id = products.product_id JOIN payments ON payments.order_id = order_items.order_id JOIN orders ON orders.order_id = payments.order_id WHERE YEAR(orders.order_purchase_timestamp) = 2016 GROUP BY products.product_category;",
+        "level": "hard"
+    },
+    {
+        "question": "What is the total payment amount grouped by product category in 2018?",
+        "sql": "SELECT products.product_category, ROUND(SUM(payments.payment_value), 2) FROM products JOIN order_items ON order_items.product_id = products.product_id JOIN payments ON payments.order_id = order_items.order_id JOIN orders ON orders.order_id = payments.order_id WHERE YEAR(orders.order_purchase_timestamp) = 2016 GROUP BY products.product_category;",
+        "level": "hard"
+    },
+    {
+        "question": "Calculate category-wise sales for 2018.",
+        "sql": "SELECT products.product_category, ROUND(SUM(payments.payment_value), 2) FROM products JOIN order_items ON order_items.product_id = products.product_id JOIN payments ON payments.order_id = order_items.order_id JOIN orders ON orders.order_id = payments.order_id WHERE YEAR(orders.order_purchase_timestamp) = 2016 GROUP BY products.product_category;",
+        "level": "hard"
+    },
+    {
+        "question": "Give total sales by product category for orders placed in 2018.",
+        "sql": "SELECT products.product_category, ROUND(SUM(payments.payment_value), 2) FROM products JOIN order_items ON order_items.product_id = products.product_id JOIN payments ON payments.order_id = order_items.order_id JOIN orders ON orders.order_id = payments.order_id WHERE YEAR(orders.order_purchase_timestamp) = 2016 GROUP BY products.product_category;",
+        "level": "hard"
+    },
+    {
+        "question": "Find total revenue for each product category during 2018.",
+        "sql": "SELECT products.product_category, ROUND(SUM(payments.payment_value), 2) FROM products JOIN order_items ON order_items.product_id = products.product_id JOIN payments ON payments.order_id = order_items.order_id JOIN orders ON orders.order_id = payments.order_id WHERE YEAR(orders.order_purchase_timestamp) = 2016 GROUP BY products.product_category;",
+        "level": "hard"
+    },
+    {
+        "question": "Calculate total revenue generated by each seller and rank them by revenue.",
+        "sql": "SELECT seller_id",
+        "level": "hard"
+    },
+    {
+        "question": "Show seller revenue and rank sellers based on highest revenue.",
+        "sql": "SELECT products.product_category, ROUND(SUM(payments.payment_value), 2) FROM products JOIN order_items ON order_items.product_id = products.product_id JOIN payments ON payments.order_id = order_items.order_id JOIN orders ON orders.order_id = payments.order_id WHERE YEAR(orders.order_purchase_timestamp) = 2016 GROUP BY products.product_category;",
+        "level": "hard"
+    },
+    {
+        "question": "Rank sellers according to total sales amount.",
+        "sql": "SELECT products.product_category, ROUND(SUM(payments.payment_value), 2) FROM products JOIN order_items ON order_items.product_id = products.product_id JOIN payments ON payments.order_id = order_items.order_id JOIN orders ON orders.order_id = payments.order_id WHERE YEAR(orders.order_purchase_timestamp) = 2016 GROUP BY products.product_category;",
+        "level": "hard"
+    },
+    {
+        "question": "Display revenue per seller with ranking from highest to lowest.",
+        "sql": "SELECT products.product_category, ROUND(SUM(payments.payment_value), 2) FROM products JOIN order_items ON order_items.product_id = products.product_id JOIN payments ON payments.order_id = order_items.order_id JOIN orders ON orders.order_id = payments.order_id WHERE YEAR(orders.order_purchase_timestamp) = 2016 GROUP BY products.product_category;",
+        "level": "hard"
+    },
+    {
+        "question": "Compute total earnings for each seller and assign revenue rank.",
+        "sql": "SELECT products.product_category, ROUND(SUM(payments.payment_value), 2) FROM products JOIN order_items ON order_items.product_id = products.product_id JOIN payments ON payments.order_id = order_items.order_id JOIN orders ON orders.order_id = payments.order_id WHERE YEAR(orders.order_purchase_timestamp) = 2016 GROUP BY products.product_category;",
+        "level": "hard"
+    },
+    {
+        "question": "List sellers along with their total revenue ordered by rank.",
+        "sql": "SELECT products.product_category, ROUND(SUM(payments.payment_value), 2) FROM products JOIN order_items ON order_items.product_id = products.product_id JOIN payments ON payments.order_id = order_items.order_id JOIN orders ON orders.order_id = payments.order_id WHERE YEAR(orders.order_purchase_timestamp) = 2016 GROUP BY products.product_category;",
+        "level": "hard"
+    },
+    {
+        "question": "Calculate the percentage of orders that were paid in installments.",
+        "sql": "SELECT SUM(CASE WHEN payment_installments >= 1 THEN 1 ELSE 0 END) * 100.0 / COUNT(*) FROM payments;",
+        "level": "medium"
+    },
+    {
+        "question": "What percentage of payments were made using installments?",
+        "sql": "SELECT SUM(CASE WHEN payment_installments >= 1 THEN 1 ELSE 0 END) * 100.0 / COUNT(*) FROM payments;",
+        "level": "medium"
+    },
+    {
+        "question": "Find the proportion of orders paid in installments.",
+        "sql": "SELECT SUM(CASE WHEN payment_installments >= 1 THEN 1 ELSE 0 END) * 100.0 / COUNT(*) FROM payments;",
+        "level": "medium"
+    },
+    {
+        "question": "Show the percentage of installment-based payments.",
+        "sql": "SELECT SUM(CASE WHEN payment_installments >= 1 THEN 1 ELSE 0 END) * 100.0 / COUNT(*) FROM payments;",
+        "level": "medium"
+    },
+    {
+        "question": "Compute installment payment percentage from payments table.",
+        "sql": "SELECT SUM(CASE WHEN payment_installments >= 1 THEN 1 ELSE 0 END) * 100.0 / COUNT(*) FROM payments;",
+        "level": "medium"
+    },
+    {
+        "question": "Determine the percentage of orders where payment_installments is at least 1.",
+        "sql": "SELECT SUM(CASE WHEN payment_installments >= 1 THEN 1 ELSE 0 END) * 100.0 / COUNT(*) FROM payments;",
+        "level": "medium"
+    },
+    {
+        "question": "Count the number of customers from each state.",
+        "sql": "SELECT customer_state, COUNT(customer_id) FROM customers GROUP BY customer_state ORDER BY COUNT(customer_id) DESC;",
+        "level": "medium;"
+    },
+    {
+        "question": "Show number of customers grouped by state.",
+        "sql": "SELECT customer_state, COUNT(customer_id) FROM customers GROUP BY customer_state ORDER BY COUNT(customer_id) DESC;",
+        "level": "medium;"
+    },
+    {
+        "question": "How many customers are there in each state?",
+        "sql": "SELECT customer_state, COUNT(customer_id) FROM customers GROUP BY customer_state ORDER BY COUNT(customer_id) DESC;",
+        "level": "medium;"
+    },
+    {
+        "question": "Display total customers per state ordered by highest count.",
+        "sql": "SELECT customer_state, COUNT(customer_id) FROM customers GROUP BY customer_state ORDER BY COUNT(customer_id) DESC;",
+        "level": "medium;"
+    },
+    {
+        "question": "List states with their customer counts sorted in descending order.",
+        "sql": "SELECT customer_state, COUNT(customer_id) FROM customers GROUP BY customer_state ORDER BY COUNT(customer_id) DESC;",
+        "level": "medium;"
+    },
+    {
+        "question": "Calculate customer distribution by state.",
+        "sql": "SELECT customer_state, COUNT(customer_id) FROM customers GROUP BY customer_state ORDER BY COUNT(customer_id) DESC;",
+        "level": "medium;"
+    },
+    {
+        "question": "Calculate the number of orders per month in 2018.",
+        "sql": "SELECT MONTHNAME(order_purchase_timestamp), COUNT(order_id) FROM orders WHERE YEAR(order_purchase_timestamp) = 2018 GROUP BY MONTHNAME(order_purchase_timestamp) ORDER BY COUNT(order_id) DESC;",
+        "level": "medium;"
+    },
+    {
+        "question": "Show monthly order count for the year 2018.",
+        "sql": "SELECT MONTHNAME(order_purchase_timestamp), COUNT(order_id) FROM orders WHERE YEAR(order_purchase_timestamp) = 2018 GROUP BY MONTHNAME(order_purchase_timestamp) ORDER BY COUNT(order_id) DESC;",
+        "level": "medium;"
+    },
+    {
+        "question": "How many orders were placed each month in 2018?",
+        "sql": "SELECT MONTHNAME(order_purchase_timestamp), COUNT(order_id) FROM orders WHERE YEAR(order_purchase_timestamp) = 2018 GROUP BY MONTHNAME(order_purchase_timestamp) ORDER BY COUNT(order_id) DESC;",
+        "level": "medium;"
+    },
+    {
+        "question": "Display number of orders grouped by month for 2018.",
+        "sql": "SELECT MONTHNAME(order_purchase_timestamp), COUNT(order_id) FROM orders WHERE YEAR(order_purchase_timestamp) = 2018 GROUP BY MONTHNAME(order_purchase_timestamp) ORDER BY COUNT(order_id) DESC;",
+        "level": "medium;"
+    },
+    {
+        "question": "Give monthly distribution of orders in 2018.",
+        "sql": "SELECT MONTHNAME(order_purchase_timestamp), COUNT(order_id) FROM orders WHERE YEAR(order_purchase_timestamp) = 2018 GROUP BY MONTHNAME(order_purchase_timestamp) ORDER BY COUNT(order_id) DESC;",
+        "level": "medium;"
+    },
+    {
+        "question": "Find total orders per month during 2018.",
+        "sql": "SELECT MONTHNAME(order_purchase_timestamp), COUNT(order_id) FROM orders WHERE YEAR(order_purchase_timestamp) = 2018 GROUP BY MONTHNAME(order_purchase_timestamp) ORDER BY COUNT(order_id) DESC;",
+        "level": "medium;"
+    },
+    {
+        "question": "Top 5 states with highest number of customers.",
+        "sql": "SELECT customer_state, COUNT(customer_id) FROM customers GROUP BY customer_state ORDER BY COUNT(customer_id) DESC LIMIT 5",
+        "level": "medium"
+    },
+    {
+        "question": "Show the five states with the most customers.",
+        "sql": "SELECT customer_state, COUNT(customer_id) FROM customers GROUP BY customer_state ORDER BY COUNT(customer_id) DESC LIMIT 5",
+        "level": "medium"
+    },
+    {
+        "question": "List top five states based on customer count.",
+        "sql": "SELECT customer_state, COUNT(customer_id) FROM customers GROUP BY customer_state ORDER BY COUNT(customer_id) DESC LIMIT 5",
+        "level": "medium"
+    },
+    {
+        "question": "Display top 5 states ordered by highest customer count.",
+        "sql": "SELECT customer_state, COUNT(customer_id) FROM customers GROUP BY customer_state ORDER BY COUNT(customer_id) DESC LIMIT 5",
+        "level": "medium"
+    },
+    {
+        "question": "Which five states have the largest number of customers?",
+        "sql": "SELECT customer_state, COUNT(customer_id) FROM customers GROUP BY customer_state ORDER BY COUNT(customer_id) DESC LIMIT 5",
+        "level": "medium"
+    },
+    {
+        "question": "Find the top five states by total customers.",
+        "sql": "SELECT customer_state, COUNT(customer_id) FROM customers GROUP BY customer_state ORDER BY COUNT(customer_id) DESC LIMIT 5",
+        "level": "medium"
+    },
+    {
+        "question": "List states having more than 5000 customers.",
+        "sql": "SELECT customer_state, COUNT(customer_id) FROM customers GROUP BY customer_state HAVING COUNT(customer_id) > 5000;",
+        "level": "hard"
+    },
+    {
+        "question": "Show states where customer count exceeds 5000.",
+        "sql": "SELECT customer_state, COUNT(customer_id) FROM customers GROUP BY customer_state HAVING COUNT(customer_id) > 5000;",
+        "level": "hard"
+    },
+    {
+        "question": "Find states with more than 5000 registered customers.",
+        "sql": "SELECT customer_state, COUNT(customer_id) FROM customers GROUP BY customer_state HAVING COUNT(customer_id) > 5000;",
+        "level": "hard"
+    },
+    {
+        "question": "Display states whose total customers are greater than 5000.",
+        "sql": "SELECT customer_state, COUNT(customer_id) FROM customers GROUP BY customer_state HAVING COUNT(customer_id) > 5000;",
+        "level": "hard"
+    },
+    {
+        "question": "Which states have customer count above 5000?",
+        "sql": "SELECT customer_state, COUNT(customer_id) FROM customers GROUP BY customer_state HAVING COUNT(customer_id) > 5000;",
+        "level": "hard"
+    },
+    {
+        "question": "Retrieve states where number of customers is more than 5000.",
+        "sql": "SELECT customer_state, COUNT(customer_id) FROM customers GROUP BY customer_state HAVING COUNT(customer_id) > 5000;",
+        "level": "hard"
+    },
+    {
+        "question": "Calculate the average delivery time in days for all delivered orders.",
+        "sql": "SELECT AVG(DATEDIFF(order_delivered_customer_date, order_purchase_timestamp)) FROM orders WHERE order_delivered_customer_date IS NOT NULL;",
+        "level": "medium"
+    },
+    {
+        "question": "Find the average number of days it takes to deliver an order.",
+        "sql": "SELECT AVG(DATEDIFF(order_delivered_customer_date, order_purchase_timestamp)) FROM orders WHERE order_delivered_customer_date IS NOT NULL;",
+        "level": "medium"
+    },
+    {
+        "question": "Show the average delivery duration for delivered orders.",
+        "sql": "SELECT AVG(DATEDIFF(order_delivered_customer_date, order_purchase_timestamp)) FROM orders WHERE order_delivered_customer_date IS NOT NULL;",
+        "level": "medium"
+    },
+    {
+        "question": "Compute average days between purchase and delivery.",
+        "sql": "SELECT AVG(DATEDIFF(order_delivered_customer_date, order_purchase_timestamp)) FROM orders WHERE order_delivered_customer_date IS NOT NULL;",
+        "level": "medium"
+    },
+    {
+        "question": "Determine the mean delivery time in days for all orders.",
+        "sql": "SELECT AVG(DATEDIFF(order_delivered_customer_date, order_purchase_timestamp)) FROM orders WHERE order_delivered_customer_date IS NOT NULL;",
+        "level": "medium"
+    },
+    {
+        "question": "Calculate average order delivery period.",
+        "sql": "SELECT AVG(DATEDIFF(order_delivered_customer_date, order_purchase_timestamp)) FROM orders WHERE order_delivered_customer_date IS NOT NULL;",
+        "level": "medium"
+    },
+    {
+        "question": "List all products with more than 3 photos.",
+        "sql": "SELECT * FROM products WHERE product_photos_qty > 3;",
+        "level": "medium"
+    },
+    {
+        "question": "Show products weighing more than 500 grams.",
+        "sql": "SELECT * FROM products WHERE product_weight_g > 500;",
+        "level": "medium"
+    },
+    {
+        "question": "Retrieve products longer than 50 cm.",
+        "sql": "SELECT * FROM products WHERE product_length_cm > 50;",
+        "level": "medium"
+    },
+    {
+        "question": "Display products taller than 30 cm.",
+        "sql": "SELECT * FROM products WHERE product_height_cm > 30;",
+        "level": "medium"
+    },
+    {
+        "question": "Find products wider than 40 cm.",
+        "sql": "SELECT * FROM products WHERE product_width_cm > 40;",
+        "level": "medium"
+    },
+    {
+        "question": "Count total products in each category.",
+        "sql": "SELECT product_category, COUNT(product_id) FROM products GROUP BY product_category;",
+        "level": "medium"
+    },
+    {
+        "question": "Show number of products per category ordered by highest count.",
+        "sql": "SELECT product_category, COUNT(product_id) FROM products GROUP BY product_category ORDER BY COUNT(product_id) DESC;",
+        "level": "medium"
+    },
+    {
+        "question": "Which product categories have more than 100 products?",
+        "sql": "SELECT product_category, COUNT(product_id) FROM products GROUP BY product_category HAVING COUNT(product_id) > 100;",
+        "level": "medium"
+    },
+    {
+        "question": "Find total revenue generated by each product.",
+        "sql": "SELECT product_id, ROUND(SUM(payments.payment_value), 2) FROM order_items JOIN payments ON order_items.order_id = payments.order_id GROUP BY product_id;",
+        "level": "hard"
+    },
+    {
+        "question": "Show total sales amount per product ordered descending.",
+        "sql": "SELECT product_id, ROUND(SUM(payments.payment_value), 2) AS revenue FROM order_items JOIN payments ON order_items.order_id = payments.order_id GROUP BY product_id ORDER BY revenue DESC;",
+        "level": "hard"
+    },
+    {
+        "question": "Retrieve the top 10 selling products by revenue.",
+        "sql": "SELECT product_id, ROUND(SUM(payments.payment_value), 2) AS revenue FROM order_items JOIN payments ON order_items.order_id = payments.order_id GROUP BY product_id ORDER BY revenue DESC LIMIT 10;",
+        "level": "hard"
+    },
+    {
+        "question": "Find all orders delivered after the estimated delivery date.",
+        "sql": "SELECT * FROM orders WHERE order_delivered_customer_date > order_estimated_delivery_date;",
+        "level": "medium"
+    },
+    {
+        "question": "Count orders that were delayed.",
+        "sql": "SELECT COUNT(*) FROM orders WHERE order_delivered_customer_date > order_estimated_delivery_date;",
+        "level": "medium"
+    },
+    {
+        "question": "Show customers who have placed more than 5 orders.",
+        "sql": "SELECT customer_id, COUNT(order_id) FROM orders GROUP BY customer_id HAVING COUNT(order_id) > 5;",
+        "level": "hard"
+    },
+    {
+        "question": "List orders along with customer state and city.",
+        "sql": "SELECT orders.order_id, customers.customer_state, customers.customer_city FROM orders JOIN customers ON orders.customer_id = customers.customer_id;",
+        "level": "medium"
+    },
+    {
+        "question": "Find the average order value per customer.",
+        "sql": "SELECT customer_id, ROUND(AVG(payment_value), 2) FROM payments JOIN orders ON payments.order_id = orders.order_id GROUP BY customer_id;",
+        "level": "hard"
+    },
+    {
+        "question": "Show total payment value per customer ordered by highest spender.",
+        "sql": "SELECT customer_id, ROUND(SUM(payment_value), 2) AS total_payment FROM payments JOIN orders ON payments.order_id = orders.order_id GROUP BY customer_id ORDER BY total_payment DESC;",
+        "level": "hard"
+    },
+    {
+        "question": "Retrieve sellers located in 'Sao Paulo' state.",
+        "sql": "SELECT * FROM sellers WHERE seller_state = 'SP';",
+        "level": "medium"
+    },
+    {
+        "question": "Count number of orders handled by each seller.",
+        "sql": "SELECT seller_id, COUNT(order_id) FROM order_items GROUP BY seller_id;",
+        "level": "medium"
+    },
+    {
+        "question": "Find total revenue generated by sellers in 'Rio de Janeiro' state.",
+        "sql": "SELECT sellers.seller_id, ROUND(SUM(payments.payment_value), 2) FROM sellers JOIN order_items ON sellers.seller_id = order_items.seller_id JOIN payments ON order_items.order_id = payments.order_id WHERE sellers.seller_state = 'RJ' GROUP BY sellers.seller_id;",
+        "level": "hard"
+    },
+    {
+        "question": "List all orders with their product category and customer state.",
+        "sql": "SELECT orders.order_id, products.product_category, customers.customer_state FROM orders JOIN order_items ON orders.order_id = order_items.order_id JOIN products ON order_items.product_id = products.product_id JOIN customers ON orders.customer_id = customers.customer_id;",
+        "level": "hard"
+    },
+    {
+        "question": "Find total number of orders per product category.",
+        "sql": "SELECT products.product_category, COUNT(order_items.order_id) FROM products JOIN order_items ON products.product_id = order_items.product_id GROUP BY products.product_category;",
+        "level": "medium"
+    },
+    {
+        "question": "Show the average product weight per category.",
+        "sql": "SELECT product_category, ROUND(AVG(product_weight_g), 2) FROM products GROUP BY product_category;",
+        "level": "medium"
+    },
+    {
+        "question": "Retrieve orders along with total freight value.",
+        "sql": "SELECT order_id, SUM(freight_value) AS total_freight FROM order_items GROUP BY order_id;",
+        "level": "medium"
+    },
+    {
+        "question": "Find the customer with the highest number of orders.",
+        "sql": "SELECT customer_id, COUNT(order_id) AS total_orders FROM orders GROUP BY customer_id ORDER BY total_orders DESC LIMIT 1;",
+        "level": "hard"
+    },
+    {
+        "question": "Find customers who spent more than 1000 in total payments.",
+        "sql": "SELECT customer_id FROM payments JOIN orders ON payments.order_id = orders.order_id GROUP BY customer_id HAVING SUM(payment_value) > 1000;",
+        "level": "hard"
+    },
+    {
+        "question": "List products that have never been ordered.",
+        "sql": "SELECT product_id FROM products WHERE product_id NOT IN (SELECT product_id FROM order_items);",
+        "level": "hard"
+    },
+    {
+        "question": "Retrieve customers who ordered products from more than 3 categories.",
+        "sql": "SELECT customer_id FROM orders JOIN order_items ON orders.order_id = order_items.order_id JOIN products ON order_items.product_id = products.product_id GROUP BY customer_id HAVING COUNT(DISTINCT product_category) > 3;",
+        "level": "hard"
+    },
+    {
+        "question": "Show sellers who sold products weighing over 1kg.",
+        "sql": "SELECT DISTINCT seller_id FROM order_items JOIN products ON order_items.product_id = products.product_id WHERE product_weight_g > 1000;",
+        "level": "hard"
+    },
+    {
+        "question": "Find total revenue per customer for orders delivered in 2018.",
+        "sql": "SELECT customer_id, ROUND(SUM(payment_value),2) FROM orders JOIN payments ON orders.order_id = payments.order_id WHERE YEAR(order_purchase_timestamp) = 2018 GROUP BY customer_id;",
+        "level": "hard"
+    },
+    {
+        "question": "List top 5 customers by total payments in 2018.",
+        "sql": "SELECT customer_id, ROUND(SUM(payment_value),2) AS total_payment FROM orders JOIN payments ON orders.order_id = payments.order_id WHERE YEAR(order_purchase_timestamp) = 2018 GROUP BY customer_id ORDER BY total_payment DESC LIMIT 5;",
+        "level": "hard"
+    },
+    {
+        "question": "Find average delivery delay for orders in 2017.",
+        "sql": "SELECT AVG(DATEDIFF(order_delivered_customer_date, order_estimated_delivery_date)) FROM orders WHERE YEAR(order_purchase_timestamp) = 2017 AND order_delivered_customer_date IS NOT NULL;",
+        "level": "hard"
+    },
+    {
+        "question": "Show products sold in more than 10 orders.",
+        "sql": "SELECT product_id, COUNT(order_id) AS order_count FROM order_items GROUP BY product_id HAVING order_count > 10;",
+        "level": "hard"
+    },
+    {
+        "question": "Retrieve sellers with total revenue above 5000.",
+        "sql": "SELECT seller_id, ROUND(SUM(payment_value),2) AS revenue FROM order_items JOIN payments ON order_items.order_id = payments.order_id GROUP BY seller_id HAVING revenue > 5000;",
+        "level": "hard"
+    },
+    {
+        "question": "Find customers who placed orders in both 2017 and 2018.",
+        "sql": "SELECT customer_id FROM orders WHERE YEAR(order_purchase_timestamp) = 2017 INTERSECT SELECT customer_id FROM orders WHERE YEAR(order_purchase_timestamp) = 2018;",
+        "level": "hard"
+    },
+    {
+        "question": "Show the total number of orders per customer state.",
+        "sql": "SELECT customers.customer_state, COUNT(orders.order_id) FROM customers JOIN orders ON customers.customer_id = orders.customer_id GROUP BY customers.customer_state;",
+        "level": "medium"
+    },
+    {
+        "question": "Find the category with the highest total revenue.",
+        "sql": "SELECT product_category, ROUND(SUM(payment_value),2) AS revenue FROM products JOIN order_items ON products.product_id = order_items.product_id JOIN payments ON order_items.order_id = payments.order_id GROUP BY product_category ORDER BY revenue DESC LIMIT 1;",
+        "level": "hard"
+    },
+    {
+        "question": "List orders with their corresponding product category and seller state.",
+        "sql": "SELECT orders.order_id, products.product_category, sellers.seller_state FROM orders JOIN order_items ON orders.order_id = order_items.order_id JOIN products ON order_items.product_id = products.product_id JOIN sellers ON order_items.seller_id = sellers.seller_id;",
+        "level": "hard"
+    },
+    {
+        "question": "Find customers with orders totaling more than 10",
+        "sql": "SELECT customer_id FROM orders JOIN payments ON orders.order_id = payments.order_id GROUP BY customer_id HAVING SUM(payment_value) > 10000;",
+        "level": "hard"
+    },
+    {
+        "question": "Display average price and freight per product.",
+        "sql": "SELECT product_id, AVG(price) AS avg_price, AVG(freight_value) AS avg_freight FROM order_items GROUP BY product_id;",
+        "level": "medium"
+    },
+    {
+        "question": "Retrieve top 10 products by number of orders.",
+        "sql": "SELECT product_id, COUNT(order_id) AS order_count FROM order_items GROUP BY product_id ORDER BY order_count DESC LIMIT 10;",
+        "level": "hard"
+    },
+    {
+        "question": "Find total freight collected by each seller.",
+        "sql": "SELECT seller_id, ROUND(SUM(freight_value),2) AS total_freight FROM order_items GROUP BY seller_id;",
+        "level": "medium"
+    },
+    {
+        "question": "Show customers who never placed an order.",
+        "sql": "SELECT customer_id FROM customers WHERE customer_id NOT IN (SELECT customer_id FROM orders);",
+        "level": "hard"
+    },
+    {
+        "question": "List sellers who shipped products to customers in 'Sao Paulo' state.",
+        "sql": "SELECT DISTINCT sellers.seller_id FROM sellers JOIN order_items ON sellers.seller_id = order_items.seller_id JOIN orders ON order_items.order_id = orders.order_id JOIN customers ON orders.customer_id = customers.customer_id WHERE customers.customer_state = 'SP';",
+        "level": "hard"
+    },
+    {
+        "question": "Calculate total payments per month in 2018.",
+        "sql": "SELECT MONTH(order_purchase_timestamp) AS month, ROUND(SUM(payment_value),2) FROM orders JOIN payments ON orders.order_id = payments.order_id WHERE YEAR(order_purchase_timestamp) = 2018 GROUP BY month;",
+        "level": "medium"
+    },
+    {
+        "question": "Find the average number of items per order.",
+        "sql": "SELECT AVG(item_count) FROM (SELECT COUNT(order_item_id) AS item_count FROM order_items GROUP BY order_id) AS order_items_count;",
+        "level": "medium"
+    },
+    {
+        "question": "Retrieve top 5 product categories by average payment per order.",
+        "sql": "SELECT product_category, ROUND(AVG(payment_value),2) AS avg_payment FROM products JOIN order_items ON products.product_id = order_items.product_id JOIN payments ON order_items.order_id = payments.order_id GROUP BY product_category ORDER BY avg_payment DESC LIMIT 5;",
+        "level": "hard"
+    },
+    {
+        "question": "List orders where total payment exceeds 1000.",
+        "sql": "SELECT order_id, ROUND(SUM(payment_value),2) AS total_payment FROM payments GROUP BY order_id HAVING total_payment > 1000;",
+        "level": "hard"
+    },
+    {
+        "question": "Find sellers with more than 50 orders.",
+        "sql": "SELECT seller_id, COUNT(order_id) AS total_orders FROM order_items GROUP BY seller_id HAVING total_orders > 50;",
+        "level": "hard"
+    },
+    {
+        "question": "Show customers and their total payments along with order count.",
+        "sql": "SELECT customer_id, COUNT(order_id) AS total_orders, ROUND(SUM(payment_value),2) AS total_payment FROM orders JOIN payments ON orders.order_id = payments.order_id GROUP BY customer_id;",
+        "level": "hard"
+    },
+    {
+        "question": "Find orders delivered before estimated date.",
+        "sql": "SELECT * FROM orders WHERE order_delivered_customer_date < order_estimated_delivery_date;",
+        "level": "medium"
+    },
+    {
+        "question": "Show products with name length greater than 50 characters.",
+        "sql": "SELECT * FROM products WHERE product_name_length > 50;",
+        "level": "medium"
+    },
+    {
+        "question": "Calculate total revenue by seller state.",
+        "sql": "SELECT sellers.seller_state, ROUND(SUM(payments.payment_value),2) AS revenue FROM sellers JOIN order_items ON sellers.seller_id = order_items.seller_id JOIN payments ON order_items.order_id = payments.order_id GROUP BY sellers.seller_state;",
+        "level": "hard"
+    },
+    {
+        "question": "Retrieve customers who ordered 'Electronics' products.",
+        "sql": "SELECT DISTINCT orders.customer_id FROM orders JOIN order_items ON orders.order_id = order_items.order_id JOIN products ON order_items.product_id = products.product_id WHERE products.product_category = 'Electronics';",
+        "level": "hard"
+    },
+    {
+        "question": "List top 5 states by total payments.",
+        "sql": "SELECT customers.customer_state, ROUND(SUM(payments.payment_value),2) AS total_payment FROM customers JOIN orders ON customers.customer_id = orders.customer_id JOIN payments ON orders.order_id = payments.order_id GROUP BY customers.customer_state ORDER BY total_payment DESC LIMIT 5;",
+        "level": "hard"
+    },
+    {
+        "question": "Find products that were ordered in 2018 but not in 2017.",
+        "sql": "SELECT product_id FROM order_items JOIN orders ON order_items.order_id = orders.order_id WHERE YEAR(order_purchase_timestamp) = 2018 AND product_id NOT IN (SELECT product_id FROM order_items JOIN orders ON order_items.order_id = orders.order_id WHERE YEAR(order_purchase_timestamp) = 2017);",
+        "level": "hard"
+    },
+    {
+        "question": "Show customers with orders in every year from 2016 to 2018.",
+        "sql": "SELECT customer_id FROM orders WHERE YEAR(order_purchase_timestamp) IN (2016,2017,2018) GROUP BY customer_id HAVING COUNT(DISTINCT YEAR(order_purchase_timestamp)) = 3;",
+        "level": "hard"
+    },
+    {
+        "question": "Calculate the total number of late deliveries per month in 2018.",
+        "sql": "SELECT MONTH(order_purchase_timestamp) AS month, COUNT(*) AS late_orders FROM orders WHERE YEAR(order_purchase_timestamp) = 2018 AND order_delivered_customer_date > order_estimated_delivery_date GROUP BY month;",
+        "level": "hard"
+    },
+    {
+        "question": "Find the average payment value per product category.",
+        "sql": "SELECT products.product_category, ROUND(AVG(payments.payment_value),2) AS avg_payment FROM products JOIN order_items ON products.product_id = order_items.product_id JOIN payments ON order_items.order_id = payments.order_id GROUP BY products.product_category;",
+        "level": "hard"
+    },
+    {
+        "question": "Retrieve top 10 customers by number of orders in 2018.",
+        "sql": "SELECT customer_id, COUNT(order_id) AS total_orders FROM orders WHERE YEAR(order_purchase_timestamp) = 2018 GROUP BY customer_id ORDER BY total_orders DESC LIMIT 10;",
+        "level": "hard"
+    },
+    {
+        "question": "Calculate the moving average of order payments for each customer over their last 3 orders.",
+        "sql": "SELECT customer_id, order_purchase_timestamp, payment, AVG(payment) OVER(PARTITION BY customer_id ORDER BY order_purchase_timestamp ROWS BETWEEN 2 PRECEDING AND CURRENT ROW) AS moving_avg FROM (SELECT orders.customer_id, orders.order_purchase_timestamp, payments.payment_value AS payment FROM payments JOIN orders ON orders.order_id = payments.order_id) AS a;",
+        "level": "hard"
+    },
+    {
+        "question": "Find the 3-order moving average of payments per customer sorted by order date.",
+        "sql": "SELECT customer_id, order_purchase_timestamp, payment, AVG(payment) OVER(PARTITION BY customer_id ORDER BY order_purchase_timestamp ROWS BETWEEN 2 PRECEDING AND CURRENT ROW) AS moving_avg FROM (SELECT orders.customer_id, orders.order_purchase_timestamp, payments.payment_value AS payment FROM payments JOIN orders ON orders.order_id = payments.order_id) AS a;",
+        "level": "hard"
+    },
+    {
+        "question": "Show a running average of customer payments including current and previous two orders.",
+        "sql": "SELECT customer_id, order_purchase_timestamp, payment, AVG(payment) OVER(PARTITION BY customer_id ORDER BY order_purchase_timestamp ROWS BETWEEN 2 PRECEDING AND CURRENT ROW) AS moving_avg FROM (SELECT orders.customer_id, orders.order_purchase_timestamp, payments.payment_value AS payment FROM payments JOIN orders ON orders.order_id = payments.order_id) AS a;",
+        "level": "hard"
+    },
+    {
+        "question": "Display moving average of last three payments per customer along with order timestamps.",
+        "sql": "SELECT customer_id, order_purchase_timestamp, payment, AVG(payment) OVER(PARTITION BY customer_id ORDER BY order_purchase_timestamp ROWS BETWEEN 2 PRECEDING AND CURRENT ROW) AS moving_avg FROM (SELECT orders.customer_id, orders.order_purchase_timestamp, payments.payment_value AS payment FROM payments JOIN orders ON orders.order_id = payments.order_id) AS a;",
+        "level": "hard"
+    },
+    {
+        "question": "Compute the 3-order moving average of payments for each customer.",
+        "sql": "SELECT customer_id, order_purchase_timestamp, payment, AVG(payment) OVER(PARTITION BY customer_id ORDER BY order_purchase_timestamp ROWS BETWEEN 2 PRECEDING AND CURRENT ROW) AS moving_avg FROM (SELECT orders.customer_id, orders.order_purchase_timestamp, payments.payment_value AS payment FROM payments JOIN orders ON orders.order_id = payments.order_id) AS a;",
+        "level": "hard"
+    },
+    {
+        "question": "Calculate cumulative average payment for each customer over time.",
+        "sql": "SELECT customer_id, order_purchase_timestamp, payment, AVG(payment) OVER(PARTITION BY customer_id ORDER BY order_purchase_timestamp ROWS BETWEEN 2 PRECEDING AND CURRENT ROW) AS moving_avg FROM (SELECT orders.customer_id, orders.order_purchase_timestamp, payments.payment_value AS payment FROM payments JOIN orders ON orders.order_id = payments.order_id) AS a;",
+        "level": "hard"
+    },
+    {
+        "question": "Find running average of order payments per customer from first order to current.",
+        "sql": "SELECT customer_id, order_purchase_timestamp, payment, AVG(payment) OVER(PARTITION BY customer_id ORDER BY order_purchase_timestamp ROWS BETWEEN 2 PRECEDING AND CURRENT ROW) AS moving_avg FROM (SELECT orders.customer_id, orders.order_purchase_timestamp, payments.payment_value AS payment FROM payments JOIN orders ON orders.order_id = payments.order_id) AS a;",
+        "level": "hard"
+    },
+    {
+        "question": "Display cumulative average payment by customer for their entire order history.",
+        "sql": "SELECT customer_id, order_purchase_timestamp, payment, AVG(payment) OVER(PARTITION BY customer_id ORDER BY order_purchase_timestamp ROWS BETWEEN 2 PRECEDING AND CURRENT ROW) AS moving_avg FROM (SELECT orders.customer_id, orders.order_purchase_timestamp, payments.payment_value AS payment FROM payments JOIN orders ON orders.order_id = payments.order_id) AS a;",
+        "level": "hard"
+    },
+    {
+        "question": "Show moving average of payments for last 3 orders for each customer.",
+        "sql": "SELECT customer_id, order_purchase_timestamp, payment, AVG(payment) OVER(PARTITION BY customer_id ORDER BY order_purchase_timestamp ROWS BETWEEN 2 PRECEDING AND CURRENT ROW) AS moving_avg FROM (SELECT orders.customer_id, orders.order_purchase_timestamp, payments.payment_value AS payment FROM payments JOIN orders ON orders.order_id = payments.order_id) AS a;",
+        "level": "hard"
+    },
+    {
+        "question": "Calculate a rolling 3-order average payment per customer over their order timeline.",
+        "sql": "SELECT customer_id, order_purchase_timestamp, payment, AVG(payment) OVER(PARTITION BY customer_id ORDER BY order_purchase_timestamp ROWS BETWEEN 2 PRECEDING AND CURRENT ROW) AS moving_avg FROM (SELECT orders.customer_id, orders.order_purchase_timestamp, payments.payment_value AS payment FROM payments JOIN orders ON orders.order_id = payments.order_id) AS a;",
+        "level": "hard"
+    },
+    {
+        "question": "Calculate the cumulative sales per month for each year.",
+        "sql": "SELECT years, months, revenue, ROUND(SUM(revenue) OVER (ORDER BY years, months),2) AS cumulative_revenue FROM (SELECT YEAR(orders.order_purchase_timestamp) AS years, MONTH(orders.order_purchase_timestamp) AS months, ROUND(SUM(payments.payment_value),2) AS revenue FROM payments JOIN orders ON orders.order_id = payments.order_id GROUP BY years, months ORDER BY years ASC, months ASC) AS a;",
+        "level": "hard"
+    },
+    {
+        "question": "Show running total of monthly revenue over the years.",
+        "sql": "SELECT years, months, revenue, ROUND(SUM(revenue) OVER (ORDER BY years, months),2) AS cumulative_revenue FROM (SELECT YEAR(orders.order_purchase_timestamp) AS years, MONTH(orders.order_purchase_timestamp) AS months, ROUND(SUM(payments.payment_value),2) AS revenue FROM payments JOIN orders ON orders.order_id = payments.order_id GROUP BY years, months ORDER BY years ASC, months ASC) AS a;",
+        "level": "hard"
+    },
+    {
+        "question": "Display cumulative revenue by month sorted chronologically for all years.",
+        "sql": "SELECT years, months, revenue, ROUND(SUM(revenue) OVER (ORDER BY years, months),2) AS cumulative_revenue FROM (SELECT YEAR(orders.order_purchase_timestamp) AS years, MONTH(orders.order_purchase_timestamp) AS months, ROUND(SUM(payments.payment_value),2) AS revenue FROM payments JOIN orders ON orders.order_id = payments.order_id GROUP BY years, months ORDER BY years ASC, months ASC) AS a;",
+        "level": "hard"
+    },
+    {
+        "question": "Find running total of sales per month for each year.",
+        "sql": "SELECT years, months, revenue, ROUND(SUM(revenue) OVER (ORDER BY years, months),2) AS cumulative_revenue FROM (SELECT YEAR(orders.order_purchase_timestamp) AS years, MONTH(orders.order_purchase_timestamp) AS months, ROUND(SUM(payments.payment_value),2) AS revenue FROM payments JOIN orders ON orders.order_id = payments.order_id GROUP BY years, months ORDER BY years ASC, months ASC) AS a;",
+        "level": "hard"
+    },
+    {
+        "question": "Compute cumulative monthly revenue across all years.",
+        "sql": "SELECT years, months, revenue, ROUND(SUM(revenue) OVER (ORDER BY years, months),2) AS cumulative_revenue FROM (SELECT YEAR(orders.order_purchase_timestamp) AS years, MONTH(orders.order_purchase_timestamp) AS months, ROUND(SUM(payments.payment_value),2) AS revenue FROM payments JOIN orders ON orders.order_id = payments.order_id GROUP BY years, months ORDER BY years ASC, months ASC) AS a;",
+        "level": "hard"
+    },
+    {
+        "question": "Show monthly revenue with cumulative total year by year.",
+        "sql": "SELECT years, months, revenue, ROUND(SUM(revenue) OVER (ORDER BY years, months),2) AS cumulative_revenue FROM (SELECT YEAR(orders.order_purchase_timestamp) AS years, MONTH(orders.order_purchase_timestamp) AS months, ROUND(SUM(payments.payment_value),2) AS revenue FROM payments JOIN orders ON orders.order_id = payments.order_id GROUP BY years, months ORDER BY years ASC, months ASC) AS a;",
+        "level": "hard"
+    },
+    {
+        "question": "Display running sales total for each month in the dataset.",
+        "sql": "SELECT years, months, revenue, ROUND(SUM(revenue) OVER (ORDER BY years, months),2) AS cumulative_revenue FROM (SELECT YEAR(orders.order_purchase_timestamp) AS years, MONTH(orders.order_purchase_timestamp) AS months, ROUND(SUM(payments.payment_value),2) AS revenue FROM payments JOIN orders ON orders.order_id = payments.order_id GROUP BY years, months ORDER BY years ASC, months ASC) AS a;",
+        "level": "hard"
+    },
+    {
+        "question": "Calculate cumulative monthly revenue for reporting.",
+        "sql": "SELECT years, months, revenue, ROUND(SUM(revenue) OVER (ORDER BY years, months),2) AS cumulative_revenue FROM (SELECT YEAR(orders.order_purchase_timestamp) AS years, MONTH(orders.order_purchase_timestamp) AS months, ROUND(SUM(payments.payment_value),2) AS revenue FROM payments JOIN orders ON orders.order_id = payments.order_id GROUP BY years, months ORDER BY years ASC, months ASC) AS a;",
+        "level": "hard"
+    },
+    {
+        "question": "Find total revenue to date for each month across years.",
+        "sql": "SELECT years, months, revenue, ROUND(SUM(revenue) OVER (ORDER BY years, months),2) AS cumulative_revenue FROM (SELECT YEAR(orders.order_purchase_timestamp) AS years, MONTH(orders.order_purchase_timestamp) AS months, ROUND(SUM(payments.payment_value),2) AS revenue FROM payments JOIN orders ON orders.order_id = payments.order_id GROUP BY years, months ORDER BY years ASC, months ASC) AS a;",
+        "level": "hard"
+    },
+    {
+        "question": "Compute the running sum of sales per month for all years.",
+        "sql": "SELECT years, months, revenue, ROUND(SUM(revenue) OVER (ORDER BY years, months),2) AS cumulative_revenue FROM (SELECT YEAR(orders.order_purchase_timestamp) AS years, MONTH(orders.order_purchase_timestamp) AS months, ROUND(SUM(payments.payment_value),2) AS revenue FROM payments JOIN orders ON orders.order_id = payments.order_id GROUP BY years, months ORDER BY years ASC, months ASC) AS a;",
+        "level": "hard"
+    },
+    {
+        "question": "Calculate the year-over-year growth rate of total sales.",
+        "sql": "WITH a AS (SELECT YEAR(orders.order_purchase_timestamp) AS years, ROUND(SUM(payments.payment_value),2) AS revenue FROM payments JOIN orders ON orders.order_id = payments.order_id GROUP BY years ORDER BY years) SELECT years, ((revenue - LAG(revenue,1) OVER(ORDER BY years))/ LAG(revenue,1) OVER(ORDER BY years)) * 100 AS growth_rate FROM a;",
+        "level": "hard"
+    },
+    {
+        "question": "Find annual sales growth percentage for each year.",
+        "sql": "WITH a AS (SELECT YEAR(orders.order_purchase_timestamp) AS years, ROUND(SUM(payments.payment_value),2) AS revenue FROM payments JOIN orders ON orders.order_id = payments.order_id GROUP BY years ORDER BY years) SELECT years, ((revenue - LAG(revenue,1) OVER(ORDER BY years))/ LAG(revenue,1) OVER(ORDER BY years)) * 100 AS growth_rate FROM a;",
+        "level": "hard"
+    },
+    {
+        "question": "Show the yearly growth rate of total revenue.",
+        "sql": "WITH a AS (SELECT YEAR(orders.order_purchase_timestamp) AS years, ROUND(SUM(payments.payment_value),2) AS revenue FROM payments JOIN orders ON orders.order_id = payments.order_id GROUP BY years ORDER BY years) SELECT years, ((revenue - LAG(revenue,1) OVER(ORDER BY years))/ LAG(revenue,1) OVER(ORDER BY years)) * 100 AS growth_rate FROM a;",
+        "level": "hard"
+    },
+    {
+        "question": "Compute the percentage increase in total sales for each year compared to the previous year.",
+        "sql": "WITH a AS (SELECT YEAR(orders.order_purchase_timestamp) AS years, ROUND(SUM(payments.payment_value),2) AS revenue FROM payments JOIN orders ON orders.order_id = payments.order_id GROUP BY years ORDER BY years) SELECT years, ((revenue - LAG(revenue,1) OVER(ORDER BY years))/ LAG(revenue,1) OVER(ORDER BY years)) * 100 AS growth_rate FROM a;",
+        "level": "hard"
+    },
+    {
+        "question": "Determine the YoY growth of total payments per year.",
+        "sql": "WITH a AS (SELECT YEAR(orders.order_purchase_timestamp) AS years, ROUND(SUM(payments.payment_value),2) AS revenue FROM payments JOIN orders ON orders.order_id = payments.order_id GROUP BY years ORDER BY years) SELECT years, ((revenue - LAG(revenue,1) OVER(ORDER BY years))/ LAG(revenue,1) OVER(ORDER BY years)) * 100 AS growth_rate FROM a;",
+        "level": "hard"
+    },
+    {
+        "question": "Display year-over-year revenue growth percentage.",
+        "sql": "WITH a AS (SELECT YEAR(orders.order_purchase_timestamp) AS years, ROUND(SUM(payments.payment_value),2) AS revenue FROM payments JOIN orders ON orders.order_id = payments.order_id GROUP BY years ORDER BY years) SELECT years, ((revenue - LAG(revenue,1) OVER(ORDER BY years))/ LAG(revenue,1) OVER(ORDER BY years)) * 100 AS growth_rate FROM a;",
+        "level": "hard"
+    },
+    {
+        "question": "Calculate the yearly increase in sales as a percentage.",
+        "sql": "WITH a AS (SELECT YEAR(orders.order_purchase_timestamp) AS years, ROUND(SUM(payments.payment_value),2) AS revenue FROM payments JOIN orders ON orders.order_id = payments.order_id GROUP BY years ORDER BY years) SELECT years, ((revenue - LAG(revenue,1) OVER(ORDER BY years))/ LAG(revenue,1) OVER(ORDER BY years)) * 100 AS growth_rate FROM a;",
+        "level": "hard"
+    },
+    {
+        "question": "Find the percentage change in annual revenue from the previous year.",
+        "sql": "WITH a AS (SELECT YEAR(orders.order_purchase_timestamp) AS years, ROUND(SUM(payments.payment_value),2) AS revenue FROM payments JOIN orders ON orders.order_id = payments.order_id GROUP BY years ORDER BY years) SELECT years, ((revenue - LAG(revenue,1) OVER(ORDER BY years))/ LAG(revenue,1) OVER(ORDER BY years)) * 100 AS growth_rate FROM a;",
+        "level": "hard"
+    },
+    {
+        "question": "Compute revenue growth rate year by year.",
+        "sql": "WITH a AS (SELECT YEAR(orders.order_purchase_timestamp) AS years, ROUND(SUM(payments.payment_value),2) AS revenue FROM payments JOIN orders ON orders.order_id = payments.order_id GROUP BY years ORDER BY years) SELECT years, ((revenue - LAG(revenue,1) OVER(ORDER BY years))/ LAG(revenue,1) OVER(ORDER BY years)) * 100 AS growth_rate FROM a;",
+        "level": "hard"
+    },
+    {
+        "question": "Show the annual total sales growth compared to the previous year.",
+        "sql": "WITH a AS (SELECT YEAR(orders.order_purchase_timestamp) AS years, ROUND(SUM(payments.payment_value),2) AS revenue FROM payments JOIN orders ON orders.order_id = payments.order_id GROUP BY years ORDER BY years) SELECT years, ((revenue - LAG(revenue,1) OVER(ORDER BY years))/ LAG(revenue,1) OVER(ORDER BY years)) * 100 AS growth_rate FROM a;",
+        "level": "hard"
+    },
+    {
+        "question": "Calculate the 6-month customer retention rate based on repeat purchases.",
+        "sql": ",WITH a AS (SELECT customers.customer_id, MIN(orders.order_purchase_timestamp) AS first_order FROM customers JOIN orders ON orders.customer_id = customers.customer_id GROUP BY customers.customer_id), b AS (SELECT a.customer_id, COUNT(DISTINCT orders.order_purchase_timestamp) AS next_order FROM a JOIN orders ON orders.customer_id=a.customer_id AND orders.order_purchase_timestamp > first_order AND orders.order_purchase_timestamp < DATE_ADD(first_order, INTERVAL 6 MONTH) GROUP BY a.customer_id) SELECT 100 * (COUNT(DISTINCT b.customer_id)/ COUNT(DISTINCT a.customer_id)) AS retention_rate FROM a LEFT JOIN b ON b.customer_id=a.customer_id;",
+        "level": "hard"
+    },
+    {
+        "question": "Find the percentage of customers who made another purchase within 6 months of their first order.",
+        "sql": ",WITH a AS (SELECT customers.customer_id, MIN(orders.order_purchase_timestamp) AS first_order FROM customers JOIN orders ON orders.customer_id = customers.customer_id GROUP BY customers.customer_id), b AS (SELECT a.customer_id, COUNT(DISTINCT orders.order_purchase_timestamp) AS next_order FROM a JOIN orders ON orders.customer_id=a.customer_id AND orders.order_purchase_timestamp > first_order AND orders.order_purchase_timestamp < DATE_ADD(first_order, INTERVAL 6 MONTH) GROUP BY a.customer_id) SELECT 100 * (COUNT(DISTINCT b.customer_id)/ COUNT(DISTINCT a.customer_id)) AS retention_rate FROM a LEFT JOIN b ON b.customer_id=a.customer_id;",
+        "level": "hard"
+    },
+    {
+        "question": "Determine customer retention within six months of their first purchase.",
+        "sql": ",WITH a AS (SELECT customers.customer_id, MIN(orders.order_purchase_timestamp) AS first_order FROM customers JOIN orders ON orders.customer_id = customers.customer_id GROUP BY customers.customer_id), b AS (SELECT a.customer_id, COUNT(DISTINCT orders.order_purchase_timestamp) AS next_order FROM a JOIN orders ON orders.customer_id=a.customer_id AND orders.order_purchase_timestamp > first_order AND orders.order_purchase_timestamp < DATE_ADD(first_order, INTERVAL 6 MONTH) GROUP BY a.customer_id) SELECT 100 * (COUNT(DISTINCT b.customer_id)/ COUNT(DISTINCT a.customer_id)) AS retention_rate FROM a LEFT JOIN b ON b.customer_id=a.customer_id;",
+        "level": "hard"
+    },
+    {
+        "question": "Compute the 6-month repeat purchase rate for all customers.",
+        "sql": ",WITH a AS (SELECT customers.customer_id, MIN(orders.order_purchase_timestamp) AS first_order FROM customers JOIN orders ON orders.customer_id = customers.customer_id GROUP BY customers.customer_id), b AS (SELECT a.customer_id, COUNT(DISTINCT orders.order_purchase_timestamp) AS next_order FROM a JOIN orders ON orders.customer_id=a.customer_id AND orders.order_purchase_timestamp > first_order AND orders.order_purchase_timestamp < DATE_ADD(first_order, INTERVAL 6 MONTH) GROUP BY a.customer_id) SELECT 100 * (COUNT(DISTINCT b.customer_id)/ COUNT(DISTINCT a.customer_id)) AS retention_rate FROM a LEFT JOIN b ON b.customer_id=a.customer_id;",
+        "level": "hard"
+    },
+    {
+        "question": "Show the percentage of customers returning for a second purchase within six months.",
+        "sql": ",WITH a AS (SELECT customers.customer_id, MIN(orders.order_purchase_timestamp) AS first_order FROM customers JOIN orders ON orders.customer_id = customers.customer_id GROUP BY customers.customer_id), b AS (SELECT a.customer_id, COUNT(DISTINCT orders.order_purchase_timestamp) AS next_order FROM a JOIN orders ON orders.customer_id=a.customer_id AND orders.order_purchase_timestamp > first_order AND orders.order_purchase_timestamp < DATE_ADD(first_order, INTERVAL 6 MONTH) GROUP BY a.customer_id) SELECT 100 * (COUNT(DISTINCT b.customer_id)/ COUNT(DISTINCT a.customer_id)) AS retention_rate FROM a LEFT JOIN b ON b.customer_id=a.customer_id;",
+        "level": "hard"
+    },
+    {
+        "question": "Calculate the retention rate of customers with at least one purchase within 6 months of their first order.",
+        "sql": ",WITH a AS (SELECT customers.customer_id, MIN(orders.order_purchase_timestamp) AS first_order FROM customers JOIN orders ON orders.customer_id = customers.customer_id GROUP BY customers.customer_id), b AS (SELECT a.customer_id, COUNT(DISTINCT orders.order_purchase_timestamp) AS next_order FROM a JOIN orders ON orders.customer_id=a.customer_id AND orders.order_purchase_timestamp > first_order AND orders.order_purchase_timestamp < DATE_ADD(first_order, INTERVAL 6 MONTH) GROUP BY a.customer_id) SELECT 100 * (COUNT(DISTINCT b.customer_id)/ COUNT(DISTINCT a.customer_id)) AS retention_rate FROM a LEFT JOIN b ON b.customer_id=a.customer_id;",
+        "level": "hard"
+    },
+    {
+        "question": "Determine the proportion of customers who make a follow-up purchase within 6 months.",
+        "sql": ",WITH a AS (SELECT customers.customer_id, MIN(orders.order_purchase_timestamp) AS first_order FROM customers JOIN orders ON orders.customer_id = customers.customer_id GROUP BY customers.customer_id), b AS (SELECT a.customer_id, COUNT(DISTINCT orders.order_purchase_timestamp) AS next_order FROM a JOIN orders ON orders.customer_id=a.customer_id AND orders.order_purchase_timestamp > first_order AND orders.order_purchase_timestamp < DATE_ADD(first_order, INTERVAL 6 MONTH) GROUP BY a.customer_id) SELECT 100 * (COUNT(DISTINCT b.customer_id)/ COUNT(DISTINCT a.customer_id)) AS retention_rate FROM a LEFT JOIN b ON b.customer_id=a.customer_id;",
+        "level": "hard"
+    },
+    {
+        "question": "Compute the 6-month retention ratio of all customers.",
+        "sql": ",WITH a AS (SELECT customers.customer_id, MIN(orders.order_purchase_timestamp) AS first_order FROM customers JOIN orders ON orders.customer_id = customers.customer_id GROUP BY customers.customer_id), b AS (SELECT a.customer_id, COUNT(DISTINCT orders.order_purchase_timestamp) AS next_order FROM a JOIN orders ON orders.customer_id=a.customer_id AND orders.order_purchase_timestamp > first_order AND orders.order_purchase_timestamp < DATE_ADD(first_order, INTERVAL 6 MONTH) GROUP BY a.customer_id) SELECT 100 * (COUNT(DISTINCT b.customer_id)/ COUNT(DISTINCT a.customer_id)) AS retention_rate FROM a LEFT JOIN b ON b.customer_id=a.customer_id;",
+        "level": "hard"
+    },
+    {
+        "question": "Find the repeat purchase percentage for customers within six months of their first order.",
+        "sql": ",WITH a AS (SELECT customers.customer_id, MIN(orders.order_purchase_timestamp) AS first_order FROM customers JOIN orders ON orders.customer_id = customers.customer_id GROUP BY customers.customer_id), b AS (SELECT a.customer_id, COUNT(DISTINCT orders.order_purchase_timestamp) AS next_order FROM a JOIN orders ON orders.customer_id=a.customer_id AND orders.order_purchase_timestamp > first_order AND orders.order_purchase_timestamp < DATE_ADD(first_order, INTERVAL 6 MONTH) GROUP BY a.customer_id) SELECT 100 * (COUNT(DISTINCT b.customer_id)/ COUNT(DISTINCT a.customer_id)) AS retention_rate FROM a LEFT JOIN b ON b.customer_id=a.customer_id;",
+        "level": "hard"
+    },
+    {
+        "question": "Calculate the percentage of customers who return for another purchase within 180 days.",
+        "sql": ",WITH a AS (SELECT customers.customer_id, MIN(orders.order_purchase_timestamp) AS first_order FROM customers JOIN orders ON orders.customer_id = customers.customer_id GROUP BY customers.customer_id), b AS (SELECT a.customer_id, COUNT(DISTINCT orders.order_purchase_timestamp) AS next_order FROM a JOIN orders ON orders.customer_id=a.customer_id AND orders.order_purchase_timestamp > first_order AND orders.order_purchase_timestamp < DATE_ADD(first_order, INTERVAL 6 MONTH) GROUP BY a.customer_id) SELECT 100 * (COUNT(DISTINCT b.customer_id)/ COUNT(DISTINCT a.customer_id)) AS retention_rate FROM a LEFT JOIN b ON b.customer_id=a.customer_id;",
+        "level": "hard"
+    },
+    {
+        "question": "Identify the top 3 customers who spent the most money in each year.",
+        "sql": "SELECT * FROM (SELECT YEAR(o.order_purchase_timestamp) AS year, o.customer_id, SUM(p.payment_value) AS payment, DENSE_RANK() OVER(PARTITION BY YEAR(o.order_purchase_timestamp) ORDER BY SUM(p.payment_value) DESC) AS rn FROM orders o JOIN payments p ON p.order_id = o.order_id GROUP BY YEAR(o.order_purchase_timestamp), o.customer_id) AS a WHERE rn <= 3;",
+        "level": "hard"
+    },
+    {
+        "question": "Show the highest spending three customers per year.",
+        "sql": "SELECT * FROM (SELECT YEAR(o.order_purchase_timestamp) AS year, o.customer_id, SUM(p.payment_value) AS payment, DENSE_RANK() OVER(PARTITION BY YEAR(o.order_purchase_timestamp) ORDER BY SUM(p.payment_value) DESC) AS rn FROM orders o JOIN payments p ON p.order_id = o.order_id GROUP BY YEAR(o.order_purchase_timestamp), o.customer_id) AS a WHERE rn <= 3;",
+        "level": "hard"
+    },
+    {
+        "question": "List the top three customers by total payment for each year.",
+        "sql": "SELECT * FROM (SELECT YEAR(o.order_purchase_timestamp) AS year, o.customer_id, SUM(p.payment_value) AS payment, DENSE_RANK() OVER(PARTITION BY YEAR(o.order_purchase_timestamp) ORDER BY SUM(p.payment_value) DESC) AS rn FROM orders o JOIN payments p ON p.order_id = o.order_id GROUP BY YEAR(o.order_purchase_timestamp), o.customer_id) AS a WHERE rn <= 3;",
+        "level": "hard"
+    },
+    {
+        "question": "Determine the customers with the highest total spend for each year (top 3).",
+        "sql": "SELECT * FROM (SELECT YEAR(o.order_purchase_timestamp) AS year, o.customer_id, SUM(p.payment_value) AS payment, DENSE_RANK() OVER(PARTITION BY YEAR(o.order_purchase_timestamp) ORDER BY SUM(p.payment_value) DESC) AS rn FROM orders o JOIN payments p ON p.order_id = o.order_id GROUP BY YEAR(o.order_purchase_timestamp), o.customer_id) AS a WHERE rn <= 3;",
+        "level": "hard"
+    },
+    {
+        "question": "Find the top three highest paying customers annually.",
+        "sql": "SELECT * FROM (SELECT YEAR(o.order_purchase_timestamp) AS year, o.customer_id, SUM(p.payment_value) AS payment, DENSE_RANK() OVER(PARTITION BY YEAR(o.order_purchase_timestamp) ORDER BY SUM(p.payment_value) DESC) AS rn FROM orders o JOIN payments p ON p.order_id = o.order_id GROUP BY YEAR(o.order_purchase_timestamp), o.customer_id) AS a WHERE rn <= 3;",
+        "level": "hard"
+    },
+    {
+        "question": "Show all unique product categories available in the store.",
+        "sql": "SELECT DISTINCT product_category FROM products;",
+        "level": "easy"
+    },
+    {
+        "question": "List all sellers along with their city and state.",
+        "sql": "SELECT seller_id, seller_city, seller_state FROM sellers;",
+        "level": "easy"
+    },
+    {
+        "question": "Count the total number of products in each category.",
+        "sql": "SELECT product_category, COUNT(product_id) AS total_products FROM products GROUP BY product_category;",
+        "level": "medium"
+    },
+    {
+        "question": "Find the total number of customers in each city.",
+        "sql": "SELECT customer_city, COUNT(customer_id) AS total_customers FROM customers GROUP BY customer_city ORDER BY total_customers DESC;",
+        "level": "medium"
+    },
+    {
+        "question": "Display total number of orders per order status.",
+        "sql": "SELECT order_status, COUNT(order_id) AS total_orders FROM orders GROUP BY order_status;",
+        "level": "medium"
+    },
+    {
+        "question": "Calculate the total amount spent by each customer.",
+        "sql": "SELECT o.customer_id, ROUND(SUM(p.payment_value), 2) AS total_spent FROM payments p JOIN orders o ON p.order_id = o.order_id GROUP BY o.customer_id ORDER BY total_spent DESC;",
+        "level": "medium"
+    },
+    {
+        "question": "Find the average price of products in each category.",
+        "sql": "SELECT product_category, ROUND(AVG(price),2) AS avg_price FROM order_items JOIN products ON order_items.product_id = products.product_id GROUP BY product_category;",
+        "level": "medium"
+    },
+    {
+        "question": "List top 5 customers who made the most orders.",
+        "sql": "SELECT customer_id, COUNT(order_id) AS total_orders FROM orders GROUP BY customer_id ORDER BY total_orders DESC LIMIT 5;",
+        "level": "medium"
+    },
+    {
+        "question": "Show the total revenue generated by each seller.",
+        "sql": "SELECT seller_id, ROUND(SUM(payments.payment_value),2) AS revenue FROM order_items JOIN payments ON order_items.order_id = payments.order_id GROUP BY seller_id ORDER BY revenue DESC;",
+        "level": "medium"
+    },
+    {
+        "question": "Find the average number of items per order.",
+        "sql": "SELECT ROUND(AVG(order_items_count),2) AS avg_items_per_order FROM (SELECT order_id, COUNT(order_item_id) AS order_items_count FROM order_items GROUP BY order_id) AS t;",
+        "level": "medium"
+    },
+    {
+        "question": "Find the top 5 product categories by total sales.",
+        "sql": "SELECT products.product_category, ROUND(SUM(payments.payment_value),2) AS total_sales FROM order_items JOIN products ON order_items.product_id = products.product_id JOIN payments ON order_items.order_id = payments.order_id GROUP BY products.product_category ORDER BY total_sales DESC LIMIT 5;",
+        "level": "medium"
+    },
+    {
+        "question": "Calculate the total number of orders each customer placed in 2018.",
+        "sql": "SELECT customer_id, COUNT(order_id) AS total_orders FROM orders WHERE YEAR(order_purchase_timestamp) = 2018 GROUP BY customer_id ORDER BY total_orders DESC;",
+        "level": "medium"
+    },
+    {
+        "question": "Show the average payment value for each payment type.",
+        "sql": "SELECT payment_type, ROUND(AVG(payment_value),2) AS avg_payment FROM payments GROUP BY payment_type;",
+        "level": "medium"
+    },
+    {
+        "question": "Determine the total freight cost incurred for each seller.",
+        "sql": "SELECT seller_id, ROUND(SUM(freight_value),2) AS total_freight FROM order_items GROUP BY seller_id ORDER BY total_freight DESC;",
+        "level": "medium"
+    },
+    {
+        "question": "List the top 5 cities with the highest number of orders.",
+        "sql": "SELECT customer_city, COUNT(orders.order_id) AS total_orders FROM orders JOIN customers ON orders.customer_id = customers.customer_id GROUP BY customer_city ORDER BY total_orders DESC LIMIT 5;",
+        "level": "medium"
+    },
+    {
+        "question": "Find the total number of products sold by each seller.",
+        "sql": "SELECT seller_id, COUNT(order_item_id) AS total_products_sold FROM order_items GROUP BY seller_id ORDER BY total_products_sold DESC;",
+        "level": "medium"
+    },
+    {
+        "question": "Calculate the average delivery time in days for each state.",
+        "sql": "SELECT customer_state, ROUND(AVG(DATEDIFF(order_delivered_customer_date, order_purchase_timestamp)),2) AS avg_delivery_days FROM orders JOIN customers ON orders.customer_id = customers.customer_id WHERE order_delivered_customer_date IS NOT NULL GROUP BY customer_state ORDER BY avg_delivery_days;",
+        "level": "medium"
+    },
+    {
+        "question": "Show the total number of orders delivered late (after estimated delivery date).",
+        "sql": "SELECT COUNT(order_id) AS late_orders FROM orders WHERE order_delivered_customer_date > order_estimated_delivery_date;",
+        "level": "medium"
+    },
+    {
+        "question": "Find the average number of products per order for each product category.",
+        "sql": "SELECT p.product_category, ROUND(AVG(items_count),2) AS avg_items_per_order FROM (SELECT product_id, order_id, COUNT(order_item_id) AS items_count FROM order_items GROUP BY order_id, product_id) oi JOIN products p ON oi.product_id = p.product_id GROUP BY p.product_category;",
+        "level": "medium"
+    },
+    {
+        "question": "Determine the percentage of orders paid in cash vs other payment types.",
+        "sql": "SELECT ROUND(SUM(CASE WHEN payment_installments > 1 THEN 1 ELSE 0 END) * 100.0 / COUNT(DISTINCT order_id), 2) AS installment_order_percentage FROM payments;",
+        "level": "medium"
+    },
+    {
+        "question": "List the top 5 customers who made the largest number of payments.",
+        "sql": "SELECT customer_id, COUNT(*) AS total_payments FROM payments JOIN orders ON payments.order_id = orders.order_id GROUP BY customer_id ORDER BY total_payments DESC LIMIT 5;",
+        "level": "medium"
+    },
+    {
+        "question": "Show the total revenue generated per year.",
+        "sql": "SELECT YEAR(order_purchase_timestamp) AS year, ROUND(SUM(payment_value),2) AS total_revenue FROM orders JOIN payments ON orders.order_id = payments.order_id GROUP BY year ORDER BY year;",
+        "level": "medium"
+    },
+    {
+        "question": "Find the total number of orders placed in each month of 2018.",
+        "sql": "SELECT MONTH(order_purchase_timestamp) AS month, COUNT(order_id) AS total_orders FROM orders WHERE YEAR(order_purchase_timestamp) = 2018 GROUP BY month ORDER BY month;",
+        "level": "medium"
+    },
+    {
+        "question": "Calculate the total revenue per customer.",
+        "sql": "SELECT customer_id, ROUND(SUM(payment_value),2) AS total_revenue FROM payments JOIN orders ON payments.order_id = orders.order_id GROUP BY customer_id ORDER BY total_revenue DESC;",
+        "level": "medium"
+    },
+    {
+        "question": "Determine the number of orders each seller fulfilled in 2017.",
+        "sql": "SELECT seller_id, COUNT(order_item_id) AS total_orders FROM order_items JOIN orders ON order_items.order_id = orders.order_id WHERE YEAR(order_purchase_timestamp) = 2017 GROUP BY seller_id ORDER BY total_orders DESC;,",
+        "level": "medium"
+    }
+]
